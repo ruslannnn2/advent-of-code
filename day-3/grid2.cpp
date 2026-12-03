@@ -4,7 +4,6 @@ using namespace std;
 
 constexpr int N = 141;
 bitset<N>find_trees(string row, long size);
-bool valid_row(int r);
 
 int main() {
   ios::sync_with_stdio(false);
